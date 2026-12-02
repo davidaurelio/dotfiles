@@ -13,3 +13,5 @@ window-new-tab-position = end
 scrollback-limit = 40000000
 copy-on-select = clipboard
 mouse-hide-while-typing = true
+
+macos-option-as-alt = false
