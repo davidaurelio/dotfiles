@@ -79,7 +79,9 @@
     },
     "use_modifier_to_send": true,
     "default_model": {
-      "model": "gpt-5.2",
+      "effort": "medium",
+      "enable_thinking": true,
+      "model": "gpt-5.6-sol",
       "provider": "copilot_chat",
     },
     "default_profile": "write",
@@ -119,17 +121,8 @@
     "claude-acp": {
       "type": "registry"
     },
-    "github-copilot-cli": {
-      "type": "registry"
-    },
     "codex-acp": {
       "type": "registry"
-    },
-    "cursor-agent": {
-      "type": "custom",
-      "command": "pnpx",
-      "args": ["@blowmage/cursor-agent-acp"],
-      "env": {},
     },
   },
 }
